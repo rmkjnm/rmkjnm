@@ -1,7 +1,7 @@
 # Hi 👋, I'm Manoj Kumar
 
 🎓 Electronics / Embedded Systems Enthusiast  
-🛠️ STM32 • C • Linux • Docker • Backend  
+🛠️ STM32 • C • Linux • Docker • Backend • FPGA
 📍 India  
 
 ---
@@ -9,7 +9,7 @@
 ## 🚀 About Me
 - I work on **embedded systems, low-level C, and backend tools**
 - Interested in **hardware-software co-design**
-- Currently learning computer organization, fpga.
+- Currently learning Machine Learning, Electronic testing.
 - ongoing project Firebase Backend implementation, API Integration, and AI/ML Classification Models of kyzen (a new version of parental control paradigm)
 
 ---
