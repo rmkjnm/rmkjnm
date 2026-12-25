@@ -1,16 +1,17 @@
  Hi 👋, I'm Manoj Kumar
 
- Electronics / Embedded Systems Enthusiast  
+ Electronics / Embedded Systems Enthusiast, RTL, Verilog  
  STM32,ESP,C,C++Linux,Docker ,Backend ,FPGA 
  
 
 ---
 
 ##  About Me
-- I work on **embedded systems,C++, C, and backend tools**
+- I work on **Physical design, verilog,embedded systems,C++, C, and backend tools**
 - Interested in **hardware-software co-design**
-- Currently learning Machine Learning, Electronic testing, VLSI and Digital IC design.
+- Currently learning Machine Learning, VLSI and Digital IC design.
 - Dashboard with capabiliy to track progress of urban infra projects with drones, LiDAR and sensors.
+- 32-bit ALU ASIC implementation
 
 ## 🧰 Tech Stack
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
